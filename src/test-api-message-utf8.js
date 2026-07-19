@@ -5,9 +5,9 @@ import path from 'node:path'
 import { once } from 'node:events'
 
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'blm-api-utf8-'))
-process.env.BAILONGMA_USER_DIR = tmp
-process.env.BAILONGMA_RESOURCES_DIR = process.cwd()
-process.env.BAILONGMA_HOST = '127.0.0.1'
+process.env.BAIRUI_USER_DIR = tmp
+process.env.BAIRUI_RESOURCES_DIR = process.cwd()
+process.env.BAIRUI_HOST = '127.0.0.1'
 
 let server = null
 let closeDBForTest = null

@@ -21,9 +21,9 @@ export const SELF_KNOWLEDGE_TOPICS = {
   self_architecture: {
     id: 'self_architecture',
     title: '白龙马架构与运行机制',
-    subtitle: 'How BaiLongma Works',
+    subtitle: 'How Bairui Works',
     icon: '⚙',
-    summary: `白龙马（BaiLongma）是一套 Electron + Node.js 的"持续意识"框架，当前版本 ${APP_VERSION}。它不是被动等待提问的聊天机器人，而是一个持续运行、自主感知、带长期记忆的 Agent。以下是当前版本的完整机制说明。`,
+    summary: `白龙马（Bairui）是一套 Electron + Node.js 的"持续意识"框架，当前版本 ${APP_VERSION}。它不是被动等待提问的聊天机器人，而是一个持续运行、自主感知、带长期记忆的 Agent。以下是当前版本的完整机制说明。`,
     sections: [
       {
         title: '整体架构',
@@ -228,7 +228,7 @@ Key 配置：serper / brave / tavily / jina / searxng，存在 config.json 顶�
   ui_design: {
     id: 'ui_design',
     title: '白龙马界面设计',
-    subtitle: 'BaiLongma UI & Scene Design',
+    subtitle: 'Bairui UI & Scene Design',
     icon: '🖥',
     summary: '白龙马的界面叫 Brain UI，运行在 Electron 渲染进程。Agent 通过声明式 Scene 协议驱动界面（UI = f(scene)），并能感知界面状态。以下是界面各部分的设计说明。',
     sections: [
@@ -319,7 +319,7 @@ export function detectSelfKnowledgeTopic(text) {
 
   // 架构 / 运行机制相关
   if (
-    /(你的代码|你.*怎么运行|你.*怎么工作|你.*架构|你.*如何运作|白龙马.*代码|bailongma.*代码|你.*实现|代码机制|运行机制|技术架构|你.*内部|你.*系统|你.*模块|你.*是怎么|你.*如何思考|你.*心跳|意识循环|认知循环|动态记忆|记忆池|审视分身|ticker|queue\.js|control\.js|llm\.js|prompt\.js|memory.*机制|记忆.*(系统|机制)|工具.*调用|capability|executor|l1.*l2|l2.*l1|两个入口|react.*任务|self.?knowledge|自知识|自我感知)/.test(
+    /(你的代码|你.*怎么运行|你.*怎么工作|你.*架构|你.*如何运作|白龙马.*代码|bairui.*代码|你.*实现|代码机制|运行机制|技术架构|你.*内部|你.*系统|你.*模块|你.*是怎么|你.*如何思考|你.*心跳|意识循环|认知循环|动态记忆|记忆池|审视分身|ticker|queue\.js|control\.js|llm\.js|prompt\.js|memory.*机制|记忆.*(系统|机制)|工具.*调用|capability|executor|l1.*l2|l2.*l1|两个入口|react.*任务|self.?knowledge|自知识|自我感知)/.test(
       t
     )
   ) {

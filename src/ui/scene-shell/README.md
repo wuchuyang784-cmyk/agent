@@ -39,7 +39,7 @@ exit(⑦⑧)、choice → intent(⑥,点选项后看浏览器 console 的 `[inte
 
 ## 跑 live 测试(连运行中的 app)
 
-1. 启动 BaiLongma(scene server 监听 `ws://127.0.0.1:3721/scene`)。
+1. 启动 Bairui(scene server 监听 `ws://127.0.0.1:3721/scene`)。
 2. 同样用静态服务器伺服本目录,浏览器打开 `index.html`。
 3. 右下角状态点变绿即握手成功;Agent 侧 `ui.set` 的变更会实时投影。choice 点击经 `sendIntent` 上行。
 

@@ -3,7 +3,7 @@ import { createContinuousPolicy } from './ui/brain-ui/voice-continuous.js'
 
 globalThis.localStorage = {
   getItem(key) {
-    if (key === 'bailongma-voice-silence-ms') return '800'
+    if (key === 'bairui-voice-silence-ms') return '800'
     return null
   },
 }

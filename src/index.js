@@ -65,7 +65,7 @@ import { scheduleSceneSurfaceRemoval } from './scene/transient-surfaces.js'
 
 function reportStartupProgress(id, status, detail, message) {
   try {
-    const reporter = globalThis.bailongmaStartupProgress
+    const reporter = globalThis.bairuiStartupProgress
     if (typeof reporter === 'function') reporter({ id, status, detail, message })
   } catch {}
 }
@@ -1119,7 +1119,7 @@ async function runTurn(input, label, msg = null) {
 
     // 2. Build system prompt (stable hard-floor) + context block (per-round dynamic)
     const persona = getConfig('persona') || ''
-    const agentName = getConfig('agent_name') || '小白龙'
+    const agentName = getConfig('agent_name') || '百瑞'
     const entities = getKnownEntities()
     const hasActiveTask = !!state.task
     const terminalStreamContext = formatTerminalStreamContext()
@@ -1692,7 +1692,7 @@ async function main() {
   }
 
   // Start HTTP API — must start regardless of activation status; the activation page depends on it
-  const apiPort = Number(process.env.BAILONGMA_PORT) || 3721
+  const apiPort = Number(process.env.BAIRUI_PORT) || 3721
   reportStartupProgress('api', 'running', `准备监听 127.0.0.1:${apiPort}`, '正在启动本地 API')
   startAPI(apiPort, {
     getStateSnapshot: () => ({

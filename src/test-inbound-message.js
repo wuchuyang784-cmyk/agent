@@ -4,8 +4,8 @@ import os from 'node:os'
 import path from 'node:path'
 
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'blm-inbound-message-'))
-process.env.BAILONGMA_USER_DIR = tmp
-process.env.BAILONGMA_RESOURCES_DIR = process.cwd()
+process.env.BAIRUI_USER_DIR = tmp
+process.env.BAIRUI_RESOURCES_DIR = process.cwd()
 
 let closeDBForTest = null
 

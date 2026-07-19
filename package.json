@@ -1,6 +1,6 @@
 {
-  "name": "bailongma",
-  "productName": "Bailongma",
+  "name": "bairui",
+  "productName": "Bairui",
   "version": "2.1.515",
   "description": "A continuously running digital consciousness framework",
   "type": "module",
@@ -66,8 +66,8 @@
     "playwright": "^1.59.1"
   },
   "build": {
-    "appId": "com.xiaoyuanda.bailongma",
-    "productName": "Bailongma",
+    "appId": "com.xiaoyuanda.bairui",
+    "productName": "Bairui",
     "artifactName": "${productName}-Setup-${version}.${ext}",
     "npmRebuild": false,
     "asar": {
@@ -103,7 +103,6 @@
       "build/icon.ico",
       "build/icon.icns",
       "build/icon.png",
-      "build/icon-mac-cartoon.png",
       "build/native-speech-recognizer",
       "sandbox/**/*",
       "!sandbox/*-test-*/**",
@@ -145,7 +144,7 @@
       "uninstallerSidebar": "build/uninstallerSidebar.bmp",
       "createDesktopShortcut": false,
       "createStartMenuShortcut": false,
-      "shortcutName": "Bailongma"
+      "shortcutName": "Bairui"
     },
     "mac": {
       "icon": "build/icon.icns",
@@ -160,8 +159,8 @@
       ],
       "category": "public.app-category.productivity",
       "extendInfo": {
-        "NSMicrophoneUsageDescription": "Bailongma uses the microphone for voice input when you enable voice features.",
-        "NSSpeechRecognitionUsageDescription": "Bailongma may use speech recognition for voice input features."
+        "NSMicrophoneUsageDescription": "Bairui uses the microphone for voice input when you enable voice features.",
+        "NSSpeechRecognitionUsageDescription": "Bairui may use speech recognition for voice input features."
       },
       "artifactName": "${productName}-${version}-mac-${arch}.${ext}"
     },
@@ -169,7 +168,7 @@
       {
         "provider": "github",
         "owner": "xiaoyuanda666-ship-it",
-        "repo": "BaiLongma",
+        "repo": "Bairui",
         "releaseType": "release"
       }
     ]

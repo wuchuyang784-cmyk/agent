@@ -209,7 +209,7 @@ export function initFeishuPopup() {
   });
 
   // SSE 实时同步
-  window.addEventListener('bailongma:social_status', (e) => {
+  window.addEventListener('bairui:social_status', (e) => {
     const d = e.detail;
     if (d?.platform !== 'feishu') return;
     if (d.status === 'connected') {

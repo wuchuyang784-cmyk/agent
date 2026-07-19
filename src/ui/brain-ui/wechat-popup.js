@@ -177,7 +177,7 @@ export function initWechatPopup() {
   document.getElementById('wechat-popup-logout-btn').addEventListener('click', triggerLogout);
 
   // sync state from SSE
-  window.addEventListener('bailongma:social_status', (e) => {
+  window.addEventListener('bairui:social_status', (e) => {
     const d = e.detail;
     if (d?.platform !== 'wechat-clawbot') return;
     if (d.status === 'connected') {

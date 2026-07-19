@@ -20,8 +20,8 @@
 //   refreshOutputStatus()          -> 重新评估并按需显示/隐藏横幅
 //   isVirtualOutputLabel(label)
 
-const OUTPUT_DEVICE_KEY = 'bailongma-voice-output-device-id'; // '' = 自动；否则为具体 deviceId
-const BANNER_DISMISS_KEY = 'bailongma-voice-output-banner-dismissed'; // 用户主动忽略后本会话不再弹
+const OUTPUT_DEVICE_KEY = 'bairui-voice-output-device-id'; // '' = 自动；否则为具体 deviceId
+const BANNER_DISMISS_KEY = 'bairui-voice-output-banner-dismissed'; // 用户主动忽略后本会话不再弹
 
 // 虚拟 / 串流 / 回环声卡关键字黑名单（小写匹配）。命中即视为"不能直接出声给用户"的设备。
 // 关键字而非精确名 → 通用覆盖各家产品和本地化名称。

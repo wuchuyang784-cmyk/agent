@@ -286,7 +286,7 @@ function makeVolcFrame(messageType, flags, serialization, payload) {
 
 function makeVolcFullClientRequest() {
   const payload = Buffer.from(JSON.stringify({
-    user: { uid: 'bailongma' },
+    user: { uid: 'bairui' },
     audio: {
       format: 'pcm',
       codec: 'raw',

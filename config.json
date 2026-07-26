@@ -1,0 +1,17 @@
+{
+  "clawbot": {
+    "accountId": "1ffb1be70cd8@im.bot",
+    "botToken": "",
+    "baseUrl": "https://ilinkai.weixin.qq.com"
+  },
+  "tts": {
+    "ttsProvider": "doubao",
+    "ttsVoiceId": "zh_female_xiaohe_uranus_bigtts",
+    "doubaoKey": ""
+  },
+  "personaFile": "warm_helper.md",
+  "embedding": {},
+  "schemaVersion": 4,
+  "provider": "deepseek",
+  "social": {}
+}
